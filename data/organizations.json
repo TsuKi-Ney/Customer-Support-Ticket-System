@@ -1,0 +1,74 @@
+[
+  {
+    "org_id": "org_6b7d42",
+    "name": "远山设计",
+    "plan": "专业版",
+    "purchased_seats": 18,
+    "active_seats": 16,
+    "pending_invites": 2,
+    "timezone": "Asia/Shanghai"
+  },
+  {
+    "org_id": "org_a91e03",
+    "name": "澄海咨询",
+    "plan": "企业版",
+    "purchased_seats": 64,
+    "active_seats": 51,
+    "pending_invites": 0,
+    "timezone": "Asia/Shanghai"
+  },
+  {
+    "org_id": "org_3f8c55",
+    "name": "杉禾科技",
+    "plan": "专业版",
+    "purchased_seats": 30,
+    "active_seats": 27,
+    "pending_invites": 0,
+    "timezone": "Asia/Shanghai"
+  },
+  {
+    "org_id": "org_d0a274",
+    "name": "青屿文化",
+    "plan": "基础版",
+    "purchased_seats": 8,
+    "active_seats": 6,
+    "pending_invites": 0,
+    "timezone": "Asia/Shanghai"
+  },
+  {
+    "org_id": "org_7c20e1",
+    "name": "北辰运营",
+    "plan": "企业版",
+    "purchased_seats": 120,
+    "active_seats": 89,
+    "pending_invites": 0,
+    "timezone": "Asia/Shanghai"
+  },
+  {
+    "org_id": "org_f45b19",
+    "name": "拾光教育",
+    "plan": "专业版",
+    "purchased_seats": 25,
+    "active_seats": 21,
+    "pending_invites": 0,
+    "timezone": "Asia/Shanghai"
+  },
+  {
+    "org_id": "org_82e4ab",
+    "name": "合页工作室",
+    "plan": "基础版",
+    "purchased_seats": 6,
+    "active_seats": 5,
+    "pending_invites": 0,
+    "timezone": "Asia/Shanghai"
+  },
+  {
+    "org_id": "org_c391d8",
+    "name": "禾序医疗",
+    "plan": "企业版",
+    "purchased_seats": 80,
+    "active_seats": 74,
+    "pending_invites": 0,
+    "timezone": "Asia/Shanghai"
+  }
+]

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>澄序 · 智能客服工作台</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/theme.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">✳</span><div><strong>澄序</strong><small>SUPPORT STUDIO</small></div></div>
+      <div class="sidebar-label">工作空间</div>
+      <button class="nav-item view-nav active" type="button" data-view="home"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m3.5 10 8.5-7 8.5 7v9.5a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1V10Z"/><path d="M9 20.5v-7h6v7"/></svg></span> 首页</button>
+      <button class="nav-item view-nav" type="button" data-view="tickets"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M7.5 9h9M7.5 13h9M7.5 17h5"/></svg></span> 工单列表 <span class="nav-count" id="navTicketCount">24</span></button>
+      <button class="nav-item view-nav" type="button" data-view="process"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="6" height="6" rx="1.5"/><rect x="15" y="4" width="6" height="6" rx="1.5"/><rect x="9" y="15" width="6" height="6" rx="1.5"/><path d="M9 7h6M6 10v3a5 5 0 0 0 5 5m7-8v3a5 5 0 0 1-5 5"/></svg></span> 工单处理</button>
+      <button class="nav-item view-nav" type="button" data-view="knowledge"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 6.5c-2.2-1.5-5-1.9-8.5-1.4v13c3.5-.5 6.3-.1 8.5 1.4m0-13c2.2-1.5 5-1.9 8.5-1.4v13c-3.5-.5-6.3-.1-8.5 1.4m0-13v13"/></svg></span> 知识库 <span class="nav-count">09</span></button>
+      <div class="sidebar-bottom"><span class="online-dot"></span><span id="modeText">正在连接服务</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div class="crumb">工作空间 <span>/</span> <span id="pageCrumb">首页</span></div><div class="top-actions"><div class="avatar">CX</div></div></header>
+      <nav class="mobile-nav" aria-label="页面导航"><button class="mobile-tab view-nav active" data-view="home">首页</button><button class="mobile-tab view-nav" data-view="tickets">工单列表</button><button class="mobile-tab view-nav" data-view="process">工单处理</button><button class="mobile-tab view-nav" data-view="knowledge">知识库</button></nav>
+      <div class="content">
+        <section id="viewHome" class="page-view">
+          <section class="hero home-hero"><div><div class="eyebrow">客服工作台</div><h1>客服工单，从问题到可核查的答复<span>。</span></h1><p>从分类、核查到答复与审批，处理过程都能回看。</p><div class="hero-actions"><button type="button" class="primary-button" data-go="process">开始处理工单</button><button type="button" class="quiet-button" data-go="tickets">查看工单列表</button></div></div><div class="hero-art" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="orbit-line"></div><div class="hero-glyph">✳</div></div></section>
+          <section class="home-project-summary" aria-labelledby="homeProjectTitle"><div class="home-project-heading"><div class="section-kicker">项目简介</div><h2 id="homeProjectTitle">工作台功能</h2></div><p>基于 LangGraph 的客服工单处理工作台。系统会识别客户问题的类型和优先级，按需核对账户信息、匹配知识库并生成参考答复；需要进一步核查或涉及高风险操作时，流程会转交人工审批或升级。处理人员可以查看每一步的判断、引用依据和执行记录，审批后也能从检查点继续处理。</p></section>
+          <div class="home-function-grid">
+            <section class="home-case-panel"><div class="home-panel-header"><div><div class="section-kicker">从一张工单开始</div><h2>打开工单，查看完整处理过程</h2></div><span class="home-panel-aux">可直接操作</span></div><div class="home-case-sample"><div id="homeCaseMeta" class="home-case-meta">正在读取工单</div><h3 id="homeCaseTitle">选择一张工单开始</h3><p id="homeCaseMessage">工单内容会显示在这里。</p></div><div class="home-case-bottom"><span>处理页可查看分类、引用文档、答复及执行记录</span><button id="homeCaseButton" class="home-case-button" type="button" disabled>打开这张工单</button></div></section>
+            <section class="home-capability-panel"><div class="section-kicker">系统能做什么</div><h2>让处理过程有据可查</h2><div class="home-capability-list"><div><span>01</span><div><strong>分类与路由</strong><p>按问题类别和优先级，选择自动答复、待核查、人工审批或紧急升级。</p></div></div><div><span>02</span><div><strong>账户与知识核对</strong><p>按需查询套餐和席位，匹配知识文档，并保留答复引用。</p></div></div><div><span>03</span><div><strong>人工介入与恢复</strong><p>审批时可修改草稿；检查点保存状态，之后继续执行。</p></div></div></div></section>
+          </div>
+        </section>
+
+        <section id="viewTickets" class="page-view" hidden>
+          <div class="page-title"><div><div class="section-kicker">INBOX</div><h1>工单列表</h1><p>浏览客户问题，点击右侧按钮进入处理流程。</p></div><span class="page-count">24 条工单</span></div>
+          <div class="workbench ticket-browser">
+            <div class="ticket-pane"><div class="ticket-toolbar"><div class="ticket-toolbar-title">全部工单 <span id="ticketCount"></span></div><div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="搜索主题、内容或组织" aria-label="搜索工单"></div><div class="filters"><button class="filter active" data-filter="all">全部</button><button class="filter" data-filter="billing">账单</button><button class="filter" data-filter="technical">技术</button><button class="filter" data-filter="access">权限</button></div></div><div id="ticketList" class="ticket-list"></div></div>
+          </div>
+        </section>
+
+        <section id="viewProcess" class="page-view" hidden>
+          <div class="page-title"><div><div class="section-kicker">WORKFLOW</div><h1>工单处理</h1><p>选择工单，运行工作流并查看处理依据。</p></div></div>
+          <div class="process-select"><div><div class="picker-label">当前工单</div><p>切换工单，查看对应的处理过程。</p></div><div class="picker-wrap"><button id="processTicketTrigger" class="picker-trigger" type="button" aria-expanded="false" aria-controls="processPicker"><span id="pickerCurrent">选择一张工单</span><span class="picker-chevron" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><path d="m5 7.5 5 5 5-5"/></svg></span></button><div id="processPicker" class="picker-popover" hidden><div class="picker-search"><span>⌕</span><input id="pickerSearch" type="search" placeholder="搜索编号、主题或组织" aria-label="搜索要处理的工单"></div><div id="pickerOptions" class="picker-options"></div></div></div></div>
+          <div class="detail-pane process-pane" id="detailPane"><div class="empty-state"><h2>选择一条工单开始</h2><p>处理路径和答复会显示在这里。</p></div></div>
+        </section>
+
+        <section id="viewKnowledge" class="page-view" hidden>
+          <div class="page-title"><div><div class="section-kicker">KNOWLEDGE BASE</div><h1>产品知识库</h1><p>工作流使用这些规则作为答复依据。</p></div></div>
+          <div id="knowledgeGrid" class="knowledge-grid"></div>
+        </section>
+        <footer class="footer">合成数据 · 不会向真实客户发送消息</footer>
+      </div>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
